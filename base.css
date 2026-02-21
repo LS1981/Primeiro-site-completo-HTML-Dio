@@ -1,0 +1,99 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    font-family: Calibri
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: rgb(182, 209, 205);
+    padding: 10px 20px 0px;
+}
+.header {
+    background-color: rgb(199, 231, 231);
+    min-height: 150px;
+    
+}
+.content {
+    background-color: rgb(232, 247, 238);
+    min-height: 300px;
+    padding: 20px;
+
+    text-align: justify;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+.footer {
+    background-color: rgb(199, 231, 231);
+    min-height: 150px;
+}
+
+.contato{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.dados{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.linha{
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.linha label{
+    width: 100px;
+    font-weight: bold;
+}
+
+.linha input,
+.linha textarea{
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.botoes{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.botoes button{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4CAF7A;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+
